@@ -18,10 +18,10 @@ and it will join on that server when this resource is run.
 
 ***Example 1***
 
-    This example shows how to join a machine to an Office Web Apps farm. This
-    shows that the new server will use all roles (it is not recommended to 
-    split roles out to dedicated servers for Office Online Server farms of 
-    less than 50 servers).
+This example shows how to join a machine to an Office Web Apps farm. This
+shows that the new server will use all roles (it is not recommended to 
+split roles out to dedicated servers for Office Online Server farms of 
+less than 50 servers).
 
 
     Configuration Example 
