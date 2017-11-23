@@ -30,6 +30,7 @@ OfficeOnlineServerDsc currently supports Office Online Server 2016 and Office We
 The OfficeOnlineServerDsc module includes the following DSC resources
 
  - [OfficeOnlineServerInstall](OfficeOnlineServerInstall)
+ - [OfficeOnlineServerInstallLanguagePack](OfficeOnlineServerInstallLanguagePack)
  - [OfficeOnlineServerWebAppsFarm](OfficeOnlineServerWebAppsFarm)
  - [OfficeOnlineServerWebAppsMachine](OfficeOnlineServerWebAppsMachine)
  
