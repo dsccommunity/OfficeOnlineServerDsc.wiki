@@ -3,7 +3,7 @@
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **Ensure** | Key | String | Set to 'present' to specificy that the Language Pack should be installed. | Present, Absent|
-| **BinaryDir** | Required | String | Path to folder that contains the setup.exe | |
+| **BinaryDir** | Required | String | Path to folder that contains the setup.exe. you will need to extract wacserverlanguagepack.exe using the /extract switch first. | |
 | **Language** | Required | String | Acronym of the locale contained in the specified Language Pack | |
 
 **Description**
