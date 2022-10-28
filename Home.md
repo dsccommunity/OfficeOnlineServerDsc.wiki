@@ -33,4 +33,4 @@ The OfficeOnlineServerDsc module includes the following DSC resources
  - [OfficeOnlineServerInstallLanguagePack](OfficeOnlineServerInstallLanguagePack)
  - [OfficeOnlineServerFarm](OfficeOnlineServerFarm)
  - [OfficeOnlineServerMachine](OfficeOnlineServerMachine)
- 
+ - [OfficeOnlineServerProductUpdate](OfficeOnlineServerProductUpdate)
