@@ -1,36 +1,62 @@
-## Welcome to the OfficeOnlineServerDsc wiki!
+# Welcome to the OfficeOnlineServerDsc wiki
 
-Here you will find all the information you need to make use of the Office Online Server DSC resources, including details of the resources that are available, current capabilities and known issues, and information to help plan a DSC based implementation of Office Web Apps.
+<sup>*OfficeOnlineServerDsc v1.5.1-preview0002*</sup>
 
-Please leave comments, feature requests, and bug reports in the [issues section](../issues) for this module.
+Here you will find all the information you need to make use of the OfficeOnlineServerDsc
+DSC resources in the latest release. This includes details of the resources
+that are available, current capabilities, known issues, and information to
+help plan a DSC based implementation of OfficeOnlineServerDsc.
 
-### Getting started
+Please leave comments, feature requests, and bug reports for this module in
+the [issues section](https://github.com/dsccommunity/OfficeOnlineServerDsc/issues)
+for this repository.
 
-To get started download OfficeOnlineServerDsc from the [PowerShell Gallery](http://www.powershellgallery.com/packages/OfficeOnlineServerDsc/) and then unzip it to one of your PowerShell modules folders (such as $env:ProgramFiles\WindowsPowerShell\Modules). 
-To install from the PowerShell gallery using PowerShellGet (in PowerShell 5.0) run the following command:
+## Deprecated resources
 
-    Find-Module -Name OfficeOnlineServerDsc -Repository PSGallery | Install-Module
+The documentation, examples, unit test, and integration tests have been removed
+for these deprecated resources. These resources will be removed
+in a future release.
 
-To confirm installation, run the below command and ensure you see the SharePoint DSC resoures available:
+*No resources are currently deprecated.*
 
-    Get-DscResource -Module OfficeOnlineServerDsc 
+## Getting started
 
-**DSC requirements**
+To get started either:
 
-To run PowerShell DSC you need to have PowerShell 4.0 or higher (which is included in Windows Management Framework 4.0 or higher). 
-This version of PowerShell is shipped with Windows Server 2012 R2, and Windows 8.1 or higher. 
-To use DSC on earlier versions of Windows install the Windows Management Framework 4.0. 
+- Install from the PowerShell Gallery using PowerShellGet by running the
+  following command:
 
-**Supported Office Online Server versions**
+```powershell
+Install-Module -Name OfficeOnlineServerDsc -Repository PSGallery
+```
 
-OfficeOnlineServerDsc currently supports Office Online Server 2016 and Office Web Apps 2013 on any OS supported by either product.
+- Download OfficeOnlineServerDsc from the [PowerShell Gallery](https://www.powershellgallery.com/packages/OfficeOnlineServerDsc)
+  and then unzip it to one of your PowerShell modules folders (such as
+  `$env:ProgramFiles\WindowsPowerShell\Modules`).
 
-### Included resources
+To confirm installation, run the below command and ensure you see the OfficeOnlineServerDsc
+DSC resources available:
 
-The OfficeOnlineServerDsc module includes the following DSC resources
+```powershell
+Get-DscResource -Module OfficeOnlineServerDsc
+```
 
- - [OfficeOnlineServerInstall](OfficeOnlineServerInstall)
- - [OfficeOnlineServerInstallLanguagePack](OfficeOnlineServerInstallLanguagePack)
- - [OfficeOnlineServerFarm](OfficeOnlineServerFarm)
- - [OfficeOnlineServerMachine](OfficeOnlineServerMachine)
- - [OfficeOnlineServerProductUpdate](OfficeOnlineServerProductUpdate)
+### Powershell
+
+It is recommended to use Windows Management Framework (PowerShell) version 5.1.
+
+To run PowerShell DSC you need to have PowerShell 4.0 or higher (which is included
+in Windows Management Framework 4.0 or higher). This version of PowerShell is
+shipped with Windows Server 2012 R2, and Windows 8.1 or higher. To use DSC
+on earlier versions of Windows install the Windows Management Framework 4.0.
+
+These DSC resources might not work with PowerShell 7.x.
+
+### Supported Office Online Server versions**
+
+OfficeOnlineServerDsc currently supports Office Online Server 2016 and
+Office Web Apps 2013 on any OS supported by either product.
+
+## Change log
+
+A full list of changes in each version can be found in the [change log](https://github.com/dsccommunity/SqlServerDsc/blob/main/CHANGELOG.md).
