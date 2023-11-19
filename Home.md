@@ -1,6 +1,6 @@
 # Welcome to the OfficeOnlineServerDsc wiki
 
-<sup>*OfficeOnlineServerDsc v1.5.1-preview0002*</sup>
+<sup>*OfficeOnlineServerDsc v1.5.1-preview0003*</sup>
 
 Here you will find all the information you need to make use of the OfficeOnlineServerDsc
 DSC resources in the latest release. This includes details of the resources
